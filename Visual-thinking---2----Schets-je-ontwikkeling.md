@@ -1,8 +1,17 @@
 # Analyseren
 ## 1 - Praatplaat
 ![WhatsApp Image 2022-11-21 at 13 38 50](https://user-images.githubusercontent.com/112861144/203057933-09830f84-1c29-450e-a3be-0f9571fb3cf3.jpeg)
-
-## 2 - Tijdlijn
+<br>Eerst heb ik een blad opgezet met de kopjes; Doelen, hobby's, zin in! en valkuilen. Bij elk kopje heb ik post-its geplakt met dingen die ik erbij vond passen. 
+<br>
+<br>Ik heb als _**doelen**_ dat ik de basis van Javascript wil leren/ontdekken, een ander bijbaantje wil vinden, meer geld wil sparen voor een nieuwe scooter en voor vakantie, mijn diploma wil halen, ervaring op wil doen bij een bedrijf, uiteindelijk mijn eigen bedrijf kan starten en vanuit het buitenland zou kunnen werken. 
+<br>
+<br>Dingen waar ik _**zin in**_ heb zijn; Mijn trip naar Jordanië en om ooit een eigen huisje (over 2 a 3 jaar) zelf in te richten en het eigen te maken.
+<br>
+<br>Mijn _**hobby's**_ zijn paardrijden en lekker eten en drinken op een terrasje.
+<br>
+<br>Mijn _**valkuilen**_ zijn dat ik vaak te laat ga slapen waardoor ik moeilijk uit mijn bed kan komen, het lange reizen, uitstelgedrag en niet zoveel zelfvertrouwen hebben.
+<br>
+<br>## 2 - Tijdlijn
 ![WhatsApp Image 2022-11-21 at 13 42 08](https://user-images.githubusercontent.com/112861144/203058079-564dca51-d16e-4c62-a89a-5cc84d594bca.jpeg)
 
 
