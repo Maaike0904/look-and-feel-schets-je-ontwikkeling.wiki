@@ -13,11 +13,12 @@
 <br>
 <br>## 2 - Tijdlijn
 ![WhatsApp Image 2022-11-21 at 13 42 08](https://user-images.githubusercontent.com/112861144/203058079-564dca51-d16e-4c62-a89a-5cc84d594bca.jpeg)
-
-
+<br>Ik heb een tijdlijn getekend die ik verdeeld heb in 4 blokken. Aan de linkerkant zijn mijn uitdagingen neergezet en aan de rechterkant mijn kansen. Ze zijn neergezet bij het blok waar ik denk dat ik ermee te maken krijg, of wanneer ik er al te maken mee heb gehad.
+<br>
 # Ontwerpen
 ## 3 - Meerdere ideeën schetsen
 ![WhatsApp Image 2022-11-21 at 13 38 51 (1)](https://user-images.githubusercontent.com/112861144/203058118-faf30318-a1fd-4971-8a54-29b5a59f2ee5.jpeg)
+Ik heb 3 verschillende schetsen gemaakt die een connectie hebben met mij. Schets 1 (hindernissen) gaat meer in op mijn hobby paardrijden, daar komt ook mijn inspiratie vandaan. Schets 2 komt van het feit dat ik een tripje naar Jordanië ga/wil maken, dus ik dacht misschien kan ik iets doen met de obstakels die je tegenkomt tijdens zo'n reis. Schets 3 heeft meer te maken met mijn gedachtes tijdens blok 1. Dit was een soort achtbaan met ups en downs. Ik heb er uiteindelijk voor gekozen om de schets met de hindernissen verder uit te 
 
 ## 4 - Uitwerken
 ![WhatsApp Image 2022-11-21 at 13 38 50 (1)](https://user-images.githubusercontent.com/112861144/203058628-70d44a01-1c2f-465e-8d77-224b40986078.jpeg)
