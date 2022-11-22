@@ -1,1 +1,1 @@
-Welcome to the look-and-feel-schets-je-ontwikkeling wiki!
+Lees meer over mijn ontwikkeling [Hier](https://github.com/Maaike0904/look-and-feel-schets-je-ontwikkeling/wiki/Visual-thinking---2----Schets-je-ontwikkeling).
