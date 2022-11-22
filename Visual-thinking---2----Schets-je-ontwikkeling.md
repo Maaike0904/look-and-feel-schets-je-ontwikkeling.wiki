@@ -5,7 +5,7 @@
 <br>
 <br>Ik heb als _**doelen**_ dat ik de basis van Javascript wil leren/ontdekken, een ander bijbaantje wil vinden, meer geld wil sparen voor een nieuwe scooter en voor vakantie, mijn diploma wil halen, ervaring op wil doen bij een bedrijf, uiteindelijk mijn eigen bedrijf kan starten en vanuit het buitenland zou kunnen werken. 
 <br>
-<br>Dingen waar ik _**zin in**_ heb zijn; Mijn trip naar Jordanië en om ooit een eigen huisje (over 2 a 3 jaar) zelf in te richten en het eigen te maken.
+<br>Dingen waar ik _**zin in**_ heb zijn; Mijn trip naar Jordanië en om ooit een eigen huisje (over 2 a 3 jaar) zelf in te richten en het helemaal mijn eigen plekje te maken.
 <br>
 <br>Mijn _**hobby's**_ zijn paardrijden en lekker eten en drinken op een terrasje.
 <br>
